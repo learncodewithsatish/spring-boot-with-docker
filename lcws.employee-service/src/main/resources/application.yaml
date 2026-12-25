@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: lcws.employee-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/2026
+    username: root
+    password: test
+
+  jpa:
+    hibernate:
+      ddl-auto: update

@@ -1,0 +1,14 @@
+services:
+  employee-service:
+    image: employee-service:latest
+    container_name: employee-service
+
+    ports:
+      - "8081:8081"
+
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://host.docker.internal:3306/2026
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: test
+
+  
