@@ -10,5 +10,15 @@ services:
       SPRING_DATASOURCE_URL: jdbc:mysql://host.docker.internal:3306/2026
       SPRING_DATASOURCE_USERNAME: root
       SPRING_DATASOURCE_PASSWORD: test
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9094
+
+    networks:
+      - application-network
+
+networks:
+  application-network:
+    external: true
+    name: application-network
+    driver: bridge
 
   
